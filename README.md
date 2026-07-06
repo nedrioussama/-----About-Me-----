@@ -15,9 +15,6 @@
   <a href="mailto:oussama.nedri@esprit.tn">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/oussama_nedri">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
 </p>
 
 ---
@@ -60,21 +57,3 @@
 <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-
----
-
-### GitHub stats
-
-<p>
-  <img height="165px" src="https://github-readme-stats.vercel.app/api?username=nedrioussama&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=0D1117" />
-  <img height="165px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nedrioussama&langs_count=8&count_private=true&layout=compact&theme=react&hide_border=true&bg_color=0D1117" />
-</p>
-
-<sub>Top languages reflect public repos only, not a full picture of my BI/data toolkit (Power BI, Azure, SSIS aren't captured here).</sub>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nedrioussama&style=flat-square" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/nedrioussama?label=Followers&style=flat-square" alt="Followers" />
-</p>
